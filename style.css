@@ -1,0 +1,161 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+}
+
+.converter {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+h1 {
+    color: #5145cd;
+    margin-bottom: 10px;
+    font-size: 27px;
+}
+
+.converter p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    outline: none;
+    font-size: 15px;
+    background: white;
+}
+
+input:focus, select:focus {
+    border-color: #667eea;
+}
+
+.currency-box {
+    display: grid;
+    grid-template-columns: 1fr 40px 1fr;
+    gap: 10px;
+    align-items: center;
+}
+
+#swap {
+    border: none;
+    background: #eeeaff;
+    color: #5145cd;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 23px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.convert-btn, .reset-btn {
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.convert-btn {
+    width: 100%;
+    color: white;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.reset-btn {
+    width: 100%;
+    margin-top: 10px;
+    background: #eee;
+    color: #333;
+}
+
+.convert-btn:hover, .reset-btn:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+.result {
+    background: #f2f0ff;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.result h3 {
+    color: #555;
+    font-size: 15px;
+}
+
+.result h2 {
+    color: #5145cd;
+    font-size: 27px;
+    margin: 12px 0;
+    overflow-wrap: anywhere;
+}
+
+.result p {
+    font-size: 12px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+#message {
+    color: #d33;
+    font-size: 13px;
+    margin: 12px 0 0;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 400px) {
+    .converter {
+        padding: 22px 15px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .currency-box {
+        gap: 5px;
+    }
+
+    select {
+        font-size: 12px;
+        padding: 10px 5px;
+    }
+}
